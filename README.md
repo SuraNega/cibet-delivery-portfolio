@@ -97,7 +97,12 @@ I co-founded the platform and started its codebase. I'm one of its two core engi
 
 <img src="assets/screenshots/admin-dashboard.png" alt="Admin dashboard" width="100%"/>
 
-<sub>The super-admin dashboard shows live KPIs (orders today, week, month and all time; packages; active restaurants and drivers) and recent orders. Sidebar modules include Merchants, Drivers, Orders, Phone Orders, Restaurant Requests, QR Menu Sync, Package Requests, Customers, Settlements, Disputes, Announcements, Special Offers, Featured & Popular, Coupons & Referrals, Order Journey, Ad Banners, Categories and Reports. *Customer names are blurred for privacy.*</sub>
+<sub>The super-admin operations hub shows:
+<br/>• <b>Live KPIs</b>: orders today, week, month and all time; packages; active restaurants; online drivers
+<br/>• <b>Live delivery map</b> with driver routes, plus on-the-road and idle driver counts and average ETA
+<br/>• <b>Active deliveries</b> with status and ETA progress
+<br/>• <b>Recent orders</b>, <b>top restaurants</b> this month, and a <b>driver status</b> split
+<br/>The sidebar groups modules into Orders, Partners, Finance and Marketing. <i>Customer names are blurred for privacy.</i></sub>
 
 ## 🌐 Official Website: [cibetdelivery.com](https://cibetdelivery.com/)
 
