@@ -5,7 +5,7 @@
 **Role:** Co-Founder & Full-Stack Engineer
 **Period:** February 2026 → present
 **Team:** Two-person core engineering team
-**Commits:** 357 of the project's 960 commits, including the first commit that started the repository
+**Commits:** 960 total in the project. I made the first commit that started the repository
 
 I work across the whole platform, from database schema and backend services to the admin portal, mobile screens and marketing websites. This page lists the systems I designed and built myself.
 

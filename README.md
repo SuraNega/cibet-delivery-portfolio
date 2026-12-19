@@ -146,7 +146,7 @@ The platform has **seven applications** sharing one Node.js backend:
 | Mobile screens | **72** |
 | Admin portal pages | **60** |
 | Backend automated test suites (Jest) | **40+** |
-| Total commits (Feb – Dec 2026) | **960** (357 authored by me) |
+| Total commits (Feb – Dec 2026) | **960** |
 
 ---
 
