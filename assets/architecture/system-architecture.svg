@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8a8f98"/>
+    </marker>
+    <linearGradient id="hdr" x1="0" x2="1">
+      <stop offset="0" stop-color="#D96B27"/>
+      <stop offset="1" stop-color="#B8541A"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="760" fill="#141414"/>
+  <rect width="1200" height="64" fill="url(#hdr)"/>
+  <text x="40" y="41" fill="#fff" font-size="24" font-weight="700">Cibet Delivery: System Architecture</text>
+  <text x="1160" y="41" fill="#ffe7d6" font-size="15" text-anchor="end">Multi-app on-demand delivery platform</text>
+
+  <!-- CLIENT TIER -->
+  <text x="40" y="104" fill="#D96B27" font-size="13" font-weight="700" letter-spacing="2">CLIENT APPLICATIONS</text>
+  <g font-size="14" fill="#f2f2f2">
+    <rect x="40" y="118" width="250" height="104" rx="12" fill="#1f1f1f" stroke="#D96B27" stroke-width="1.5"/>
+    <text x="58" y="146" font-weight="700" font-size="16">Mobile App</text>
+    <text x="58" y="168" fill="#b5b5b5">React Native · Android &amp; iOS</text>
+    <text x="58" y="190" fill="#b5b5b5">Customer · Driver · Restaurant</text>
+    <text x="58" y="210" fill="#b5b5b5">Redux Toolkit · Google Maps · FCM</text>
+
+    <rect x="310" y="118" width="190" height="104" rx="12" fill="#1f1f1f" stroke="#3a3a3a"/>
+    <text x="328" y="146" font-weight="700" font-size="16">Customer Web</text>
+    <text x="328" y="168" fill="#b5b5b5">React 19 · Vite</text>
+    <text x="328" y="190" fill="#b5b5b5">Telegram Mini App</text>
+    <text x="328" y="210" fill="#b5b5b5">Leaflet / OSM</text>
+
+    <rect x="520" y="118" width="190" height="104" rx="12" fill="#1f1f1f" stroke="#D96B27" stroke-width="1.5"/>
+    <text x="538" y="146" font-weight="700" font-size="16">Admin Portal</text>
+    <text x="538" y="168" fill="#b5b5b5">React 19 · Recharts</text>
+    <text x="538" y="190" fill="#b5b5b5">Ops · Finance · Marketing</text>
+    <text x="538" y="210" fill="#b5b5b5">Firebase Web Push</text>
+
+    <rect x="730" y="118" width="190" height="104" rx="12" fill="#1f1f1f" stroke="#3a3a3a"/>
+    <text x="748" y="146" font-weight="700" font-size="16">Merchant Portal</text>
+    <text x="748" y="168" fill="#b5b5b5">React 19 · Vite</text>
+    <text x="748" y="190" fill="#b5b5b5">Orders · Menu · Hours</text>
+    <text x="748" y="210" fill="#b5b5b5">Courier requests</text>
+
+    <rect x="940" y="118" width="220" height="104" rx="12" fill="#1f1f1f" stroke="#D96B27" stroke-width="1.5"/>
+    <text x="958" y="146" font-weight="700" font-size="16">Websites</text>
+    <text x="958" y="168" fill="#b5b5b5">cibetdelivery.com (landing)</text>
+    <text x="958" y="190" fill="#b5b5b5">Partner restaurant sites</text>
+    <text x="958" y="210" fill="#b5b5b5">GSAP · Anime.js · Motion</text>
+  </g>
+
+  <!-- arrows client -> gateway -->
+  <g stroke="#8a8f98" stroke-width="1.6" marker-end="url(#a)">
+    <line x1="165" y1="222" x2="165" y2="282"/>
+    <line x1="405" y1="222" x2="405" y2="282"/>
+    <line x1="615" y1="222" x2="615" y2="282"/>
+    <line x1="825" y1="222" x2="825" y2="282"/>
+    <line x1="1050" y1="222" x2="1050" y2="282"/>
+  </g>
+  <text x="1170" y="258" fill="#8a8f98" font-size="12" text-anchor="end">HTTPS REST + WebSocket</text>
+
+  <!-- GATEWAY -->
+  <rect x="40" y="286" width="1120" height="48" rx="10" fill="#1b1b1b" stroke="#3a3a3a"/>
+  <text x="600" y="316" fill="#e6e6e6" font-size="15" text-anchor="middle"><tspan font-weight="700">Nginx</tspan>  ·  TLS (Let's Encrypt)  ·  multi-domain routing  ·  static SPA hosting  ·  /api  /socket.io  /uploads reverse proxy</text>
+
+  <line x1="600" y1="334" x2="600" y2="372" stroke="#8a8f98" stroke-width="1.6" marker-end="url(#a)"/>
+
+  <!-- BACKEND -->
+  <text x="40" y="368" fill="#D96B27" font-size="13" font-weight="700" letter-spacing="2">BACKEND · NODE.JS / EXPRESS (PM2)</text>
+  <rect x="40" y="378" width="1120" height="214" rx="14" fill="#1a1a1a" stroke="#D96B27" stroke-width="1.5"/>
+  <g font-size="13" fill="#f2f2f2">
+    <rect x="60" y="398" width="200" height="82" rx="10" fill="#242424"/>
+    <text x="76" y="422" font-weight="700" font-size="14">REST API</text>
+    <text x="76" y="443" fill="#b5b5b5">29 route modules</text>
+    <text x="76" y="462" fill="#b5b5b5">JWT · RBAC · validation</text>
+
+    <rect x="275" y="398" width="200" height="82" rx="10" fill="#242424"/>
+    <text x="291" y="422" font-weight="700" font-size="14">Socket.io realtime</text>
+    <text x="291" y="443" fill="#b5b5b5">Order status · live GPS</text>
+    <text x="291" y="462" fill="#b5b5b5">Admin notifications</text>
+
+    <rect x="490" y="398" width="200" height="82" rx="10" fill="#242424"/>
+    <text x="506" y="422" font-weight="700" font-size="14">Dispatch engine</text>
+    <text x="506" y="443" fill="#b5b5b5">Driver auto-assignment</text>
+    <text x="506" y="462" fill="#b5b5b5">Package dispatch monitor</text>
+
+    <rect x="705" y="398" width="200" height="82" rx="10" fill="#242424"/>
+    <text x="721" y="422" font-weight="700" font-size="14">Pricing engine</text>
+    <text x="721" y="443" fill="#b5b5b5">Distance · weight · surge</text>
+    <text x="721" y="462" fill="#b5b5b5">Commission schedules</text>
+
+    <rect x="920" y="398" width="220" height="82" rx="10" fill="#242424"/>
+    <text x="936" y="422" font-weight="700" font-size="14">Finance</text>
+    <text x="936" y="443" fill="#b5b5b5">Settlements · ledger</text>
+    <text x="936" y="462" fill="#b5b5b5">Wallets · refunds · receipts</text>
+
+    <rect x="60" y="494" width="265" height="82" rx="10" fill="#242424"/>
+    <text x="76" y="518" font-weight="700" font-size="14">Growth &amp; marketing</text>
+    <text x="76" y="539" fill="#b5b5b5">Coupons · referrals · Order Journey</text>
+    <text x="76" y="558" fill="#b5b5b5">Special offers · banners · campaigns</text>
+
+    <rect x="340" y="494" width="265" height="82" rx="10" fill="#242424"/>
+    <text x="356" y="518" font-weight="700" font-size="14">Platform control</text>
+    <text x="356" y="539" fill="#b5b5b5">Service areas · geofencing</text>
+    <text x="356" y="558" fill="#b5b5b5">Kill switches · peak-hour toggles</text>
+
+    <rect x="620" y="494" width="250" height="82" rx="10" fill="#242424"/>
+    <text x="636" y="518" font-weight="700" font-size="14">Notifications</text>
+    <text x="636" y="539" fill="#b5b5b5">FCM push · SMS OTP · email</text>
+    <text x="636" y="558" fill="#b5b5b5">Telegram bots (4 roles)</text>
+
+    <rect x="885" y="494" width="255" height="82" rx="10" fill="#242424"/>
+    <text x="901" y="518" font-weight="700" font-size="14">Recommendations</text>
+    <text x="901" y="539" fill="#b5b5b5">Food assistant sessions</text>
+    <text x="901" y="558" fill="#b5b5b5">Event tracking</text>
+  </g>
+
+  <!-- arrows to data / external -->
+  <g stroke="#8a8f98" stroke-width="1.6" marker-end="url(#a)">
+    <line x1="300" y1="592" x2="300" y2="640"/>
+    <line x1="900" y1="592" x2="900" y2="640"/>
+  </g>
+
+  <!-- DATA -->
+  <rect x="40" y="644" width="520" height="92" rx="12" fill="#1f1f1f" stroke="#3a3a3a"/>
+  <text x="60" y="672" fill="#D96B27" font-size="13" font-weight="700" letter-spacing="2">DATA</text>
+  <text x="60" y="698" fill="#f2f2f2" font-size="15" font-weight="700">PostgreSQL · Sequelize ORM</text>
+  <text x="60" y="720" fill="#b5b5b5" font-size="13">64 models · 86 SQL migrations · Cloudinary / local media storage</text>
+
+  <rect x="580" y="644" width="580" height="92" rx="12" fill="#1f1f1f" stroke="#3a3a3a"/>
+  <text x="600" y="672" fill="#D96B27" font-size="13" font-weight="700" letter-spacing="2">EXTERNAL SERVICES</text>
+  <text x="600" y="698" fill="#f2f2f2" font-size="15" font-weight="700">Chapa payments (telebirr, CBE Birr, M-Pesa, cards)</text>
+  <text x="600" y="720" fill="#b5b5b5" font-size="13">Firebase Cloud Messaging · Telegram Bot API · Nominatim / OSM · Google Maps · Resend</text>
+</svg>
