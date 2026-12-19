@@ -95,7 +95,7 @@ I co-founded the platform and started its codebase. I'm one of its two core engi
 
 ## 🖥️ Admin Operations Portal
 
-<img src="assets/screenshots/admin-dashboard.png" alt="Admin dashboard" width="100%"/>
+<img src="assets/screenshots/admin-operations-hub.png" alt="Admin dashboard" width="100%"/>
 
 <sub>The super-admin operations hub shows:
 <br/>• <b>Live KPIs</b>: orders today, week, month and all time; packages; active restaurants; online drivers
